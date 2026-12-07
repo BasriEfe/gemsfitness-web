@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Gem's Fitness Club, Antalya: kişisel antrenör ekibi, üyelik ve PT paketleri, QR girişli üye uygulaması.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<title>Gem's Fitness Club</title>
+<meta name="claude:search" content="Tek sayfalık spor salonu tanıtım sitesi: altıgen tavan ışıklarıyla açılan siyah-sarı bir sahne, salon alanları, kişisel antrenör ekibi, üyelik ve PT paket fiyatları, üye uygulamasının telefona kurulumu ve iletişim. Kaydırdıkça animasyonlu geçişleri olan, poster havasında bir fitness landing page.">
+<link rel="stylesheet" href="css/site.css">
+
+</head>
+<body>
+<div id="bar"></div>
+<svg class="sprite" width="0" height="0" aria-hidden="true"><defs><linearGradient id="gTable" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset=".55" stop-color="#ffd400"/><stop offset="1" stop-color="#f0b000"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff8d6" stop-opacity=".55"/><stop offset="1" stop-color="#ffd400" stop-opacity="0"/></radialGradient></defs>
+
+<symbol id="hexf" viewBox="0 0 100 115"><polygon points="50,0 100,28.75 100,86.25 50,115 0,86.25 0,28.75" fill="url(#gTable)"/><polygon points="50,0 100,28.75 50,57.5" fill="#fff3a0" opacity=".55"/><polygon points="100,86.25 50,115 50,57.5" fill="#b88200" opacity=".45"/></symbol>
+</svg>
+
+<nav id="nav">
+ <a class="brand" href="#top"><img src="img/gems-rozet.svg" alt="" width="44" height="44"><span>GEM<span class="ap">’</span>S</span></a>
+ <div class="links"><a href="#salon">Salon</a><a href="#ekip">Ekip</a><a href="#paketler">Paketler</a><a href="#uygulama">Uygulama</a><a href="#iletisim">İletişim</a></div>
+ <a class="btn y" href="#uygulama">Uygulamayı kur</a>
+</nav>
+
+<header class="hero" id="top">
+ <svg id="ceil" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+ <div class="floor"></div>
+ <img class="bigem" src="img/gems-rozet.svg" alt="Gem's Fitness Club logosu">
+ <div class="in wrap">
+  <h1>GEM<span class="ap">’</span>S<small>FITNESS CLUB</small></h1>
+  <div class="row">
+   <p>Antalya'da, Çağdaş Eğitim Kurumları'nın tam karşısında. Kişisel antrenör ekibi, QR ile giriş ve cebinde salon uygulaması.</p>
+   <div class="cta"><a class="btn y" href="#paketler">Paketleri gör</a><a class="btn o" href="#ekip">Ekiple tanış</a></div>
+  </div>
+ </div>
+</header>
+
+<div class="mqw"><div class="mq" aria-hidden="true"><div id="mq"></div></div></div>
+
+<section class="band" id="hakkinda">
+ <div class="wrap">
+  <h2 class="rv">Işığın altında<br>çalışan bir salon</h2>
+  <p class="lead rv">Gem's'te tavandaki altıgen ışıklar yanınca salon sahneye dönüşüyor. Ağırlıktan kardiyoya her alan tek çatı altında, her üye uygulamayla salona QR kodla giriyor, PT derslerini telefondan takip ediyor.</p>
+  <div class="stats rv2">
+   <div><b data-n="300" data-s="+">300+</b><span>aktif üye</span></div>
+   <div><b data-n="4">4</b><span>kişisel antrenör</span></div>
+   <div><b data-n="2300" data-s="+">2.300+</b><span>Instagram takipçisi</span></div>
+   <div><b>QR</b><span>ile saniyede giriş ve çıkış</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="salon" id="salon">
+ <div class="pin" id="pin">
+  <div class="stick">
+   <header><h2>Salonu gez</h2><p class="lead m0">Kaydırdıkça alanlar yan yana akar. Telefonda parmağınla kaydır.</p></header>
+   <div class="track" id="track"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="ekip">
+ <div class="wrap">
+  <h2 class="rv">PT ekibi</h2>
+  <p class="lead rv">Hedefin kilo vermek, güçlenmek ya da sadece düzen kurmak olsun; programını birlikte yazacağın dört antrenör. Ders talebini uygulamadan gönder, saatin kesinleşsin.</p>
+  <div class="team" id="team"></div>
+ </div>
+</section>
+
+<section class="band pk" id="paketler">
+ <div class="wrap">
+  <h2 class="rv">Paketler</h2>
+  <div class="tabs" role="tablist">
+   <button role="tab" id="t-uye" aria-selected="true">Salon üyeliği</button>
+   <button role="tab" id="t-pt" aria-selected="false">PT ders paketleri</button>
+  </div>
+  <div class="plans" id="plans"></div>
+  <p class="note">Fiyatlar örnek olarak gösterilmektedir; güncel fiyat ve kampanyalar için salona danışın.</p>
+ </div>
+</section>
+
+<section class="band app" id="uygulama">
+ <div class="wrap grid">
+  <div>
+   <h2 class="rv">Salon cebinde</h2>
+   <p class="lead rv">Gem's uygulaması mağazaya gerek kalmadan, bağlantıdan telefonuna kurulur. Girişte QR'ını okut, dersini gör, paketini takip et.</p>
+   <div class="feat">
+    <div class="rv2"><b>QR giriş ve çıkış</b><span>Kapıdaki ekrana telefonunu tut, girişin kaydolsun.</span></div>
+    <div class="rv2"><b>PT derslerin</b><span>Kalan ders hakkın, yaklaşan saatlerin, hocanın onayı.</span></div>
+    <div class="rv2"><b>Paket ve ödeme</b><span>Üyelik bitişi, taksitler ve ödemeler tek ekranda.</span></div>
+    <div class="rv2"><b>Gelişim takibi</b><span>Ölçümler ve gelişim fotoğrafların zaman çizgisinde.</span></div>
+   </div>
+   <div class="steps">
+    <div><b>iPhone</b>Safari'de bağlantıyı aç, Paylaş simgesine dokun, Ana Ekrana Ekle'yi seç.</div>
+    <div><b>Android</b>Chrome'da bağlantıyı aç, menüden Uygulamayı yükle'ye dokun.</div>
+   </div>
+   <p class="mt"><a class="btn y" href="#iletisim">Kurulum bağlantısını al</a></p>
+  </div>
+  <div class="phone rv2" aria-label="Uygulama ekranı örneği">
+   <div class="notch"></div>
+   <div class="scr">
+    <div class="top"><span>Merhaba, Deniz</span><img src="img/gems-rozet.svg" alt=""></div>
+    <div class="qr" id="qr"></div>
+    <div class="card"><div class="k">Üyelik</div><div class="v">6 Aylık · 112 gün kaldı</div><div class="meter"><i></i></div></div>
+    <div class="card"><div class="k">Sıradaki PT dersin</div><div class="v">Perşembe 18:00</div><div class="k mt4">12 Ders PT · 7 ders kaldı</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band ig" id="instagram">
+ <div class="wrap">
+  <div><h2 class="rv">Salondan son kareler</h2><p>Antrenmanlar, ekip ve kampanyalar her gün Instagram'da.</p></div>
+  <a class="btn y" href="https://www.instagram.com/gemsfitness07/" target="_blank" rel="noopener noreferrer">@gemsfitness07'yi takip et</a>
+ </div>
+</section>
+
+<section class="band" id="iletisim">
+ <div class="wrap">
+  <h2 class="rv">Gel, ışıklar açık</h2>
+  <div class="contact">
+   <div class="info">
+    <div class="rv"><b>Adres</b><span>Çağdaş Eğitim Kurumları karşısı, Antalya</span></div>
+    <a class="rv" href="https://www.google.com/maps/search/?api=1&amp;query=Gem's+Fitness+Club+Antalya" target="_blank" rel="noopener noreferrer"><b>Yol tarifi</b><span>Google Haritalar'da aç</span></a>
+    <a class="rv" href="https://www.instagram.com/gemsfitness07/" target="_blank" rel="noopener noreferrer"><b>Instagram</b><span>@gemsfitness07</span></a>
+    <a class="rv" href="mailto:gemsfitness07@gmail.com"><b>E-posta</b><span>gemsfitness07@gmail.com</span></a>
+   </div>
+   <div class="map rv2"><svg id="map" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-label="Konum çizimi: salon, Çağdaş Eğitim Kurumları'nın karşısında"></svg></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band ft">
+ <div class="wrap">
+  <a class="brand" href="#top"><img src="img/gems-rozet.svg" alt="" width="44" height="44"><span>GEM<span class="ap">’</span>S</span></a>
+  <span>© 2026 Gem's Fitness Club · Antalya</span>
+ </div>
+ <details class="legal" id="gizlilik"><summary>Gizlilik ve çerezler</summary>
+  <p>Bu site çerez, yerel depolama ya da takip kodu kullanmaz; form içermez ve ziyaretçiden kişisel veri toplamaz. Yazı tipleri ve görseller bu sunucudan yüklenir, üçüncü taraflara istek gönderilmez.</p>
+  <p>Instagram, Google Haritalar ve e-posta bağlantıları yalnızca tıkladığınızda açılır; o andan sonra ilgili hizmetin kendi gizlilik politikası geçerlidir. Üyelik ve kişisel verileriniz yalnızca Gem's uygulamasında, KVKK aydınlatma metniyle işlenir.</p>
+ </details>
+</footer>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>

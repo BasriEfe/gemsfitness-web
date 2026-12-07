@@ -1,0 +1,4 @@
+Contact: mailto:gemsfitness07@gmail.com
+Expires: 2027-11-30T23:59:00.000Z
+Preferred-Languages: tr, en
+Canonical: https://basriefe.github.io/gemsfitness-web/.well-known/security.txt
